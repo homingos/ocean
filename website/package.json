@@ -22,7 +22,7 @@
     "@mdx-js/react": "^3.0.1",
     "@types/react": "^18.3.3",
     "clsx": "^2.1.1",
-    "docusaurus-plugin-internaldocs-fb": "^1.18.2",
+    "docusaurus-plugin-internaldocs-fb": "^1.19.2",
     "postcss": "^8.4.39",
     "prism-react-renderer": "^2.3.0",
     "react": "^18.3.1",
